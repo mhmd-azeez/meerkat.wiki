@@ -12,6 +12,8 @@ Meerkat is intended to be simple and fast, So we will implement the least amount
  - See specific event groups and its occurances
  - Being able to mark errors as resolved
  - Realtime charts via SignalR
+ - Notifications through Chrome push notification and Email
+ - Subscribe to notifications of a specific group in an opt-in way
 
 ### APIs
  - API to report errors
